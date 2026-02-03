@@ -1,0 +1,67 @@
+.logo{
+  font-family: var(--ff-leckeli-one);
+  line-height: auto;
+  font-weight: regular;
+  font-size: 2,5rem;
+}
+
+.heading{
+  font-family: var(--ff-baloo-2);
+  line-height: auto;
+  font-weight: bold;
+  color: var(--text-heading);
+}
+
+.heading-md{
+  font-size: 1.75rem;
+}
+
+.heading-sm{
+  font-size: 1.125rem;
+}
+
+.body{
+  font-family: var(--ff-open-sans);
+  line-height: auto;
+  color: var(--text-body);
+}
+
+.body-md-regular{
+  font-size: 1rem;
+}
+
+.body-sm-regular{
+  font-size: 0.875rem;
+}
+
+.body-xs-regular{
+  font-size: 0.75rem;
+}
+
+.body-md-semibold{
+  font-size: 1rem;
+}
+
+.body-sm-semibold{
+  font-size: 0.875rem;
+}
+
+.body-xs-semibold{
+  font-size: 0.75rem;
+}
+
+.flex{
+ display: flex;
+}
+
+.align-center{
+  align-items: center;
+}
+
+.justify-center{
+  justify-content: center;
+}
+
+.grid{
+  display: grid;
+}
