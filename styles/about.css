@@ -1,0 +1,310 @@
+.hero {
+  flex-basis: 400px;
+  margin-right: 130px;
+
+  width: 100%;
+  height: 728px;
+  background-image: url(../assets/image/Background.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+
+  border-radius: .875rem;
+
+  & .header {
+    padding: 32px;
+
+    & .img-logo {
+      width: 45px;
+      height: 48px;
+    }
+
+    & .logo {
+      margin-top: 1rem;
+    }
+
+    & p {
+      color: var(--text-heading);
+      font-size: 1rem;
+      font-weight: 300;
+      margin-top: .75rem;
+    }
+  }
+}
+
+.invitation {
+  flex-basis: 820px;
+}
+
+.about {
+  border: none;
+
+  & .check-flex {
+    padding: .25rem;
+  }
+
+  & .check-inline>label {
+    gap: .5rem;
+  }
+
+  & input[type="radio"] {
+    display: none;
+  }
+
+  & input[type="radio"]:checked+label {
+    width: 100%;
+    height: 40px;
+    background-color: var(--shape-button);
+    border-radius: .5rem;
+    font-weight: 500;
+    color: var(--text-heading);
+  }
+
+}
+
+.customization {
+
+  h3 {
+    margin-top: 1.5rem;
+  }
+
+  & .colors {
+    margin-top: 1rem;
+    gap: .75rem;
+    cursor: pointer;
+
+    & .color {
+
+      & input[type="radio"] {
+        display: none;
+      }
+
+      & label {
+        display: block;
+        width: 40px;
+        height: 40px;
+        border: 5px solid var(--shape-button);
+        border-radius: 50%;
+        cursor: pointer;
+      }
+
+
+      & input[type="radio"]:checked+label {
+        outline: 2px solid var(--brand-light);
+      }
+
+      & .brand-light {
+        background-color: var(--brand-light);
+      }
+
+      & .navy {
+        background-color: var(--navy);
+      }
+
+      & .purple {
+        background-color: var(--purple);
+      }
+
+      & .fuschia {
+        background-color: var(--fuschia);
+      }
+
+      & .pink {
+        background-color: var(--pink);
+      }
+
+      & .danger {
+        background-color: var(--danger);
+      }
+
+      & .orange {
+        background-color: var(--orange);
+      }
+
+      & .yellow {
+        background-color: var(--yellow);
+      }
+
+      & .lime {
+        background-color: var(--lime);
+      }
+
+      & .green {
+        background-color: var(--green);
+      }
+
+      & .cyan {
+        background-color: var(--cyan);
+      }
+
+    }
+
+  }
+
+  & .cards {
+    margin-top: 1rem;
+    flex-wrap: wrap;
+    gap: .5rem;
+
+    & .card {
+      max-width: 134px;
+      display: flex;
+      flex-direction: column;
+      background-color: var(--shape-button);
+      border: 2px solid var(--input-stroke);
+      border-radius: .75rem;
+      padding: .25rem;
+      cursor: pointer;
+    }
+
+    & span {
+      margin-block: .5rem .25rem;
+      text-align: center;
+      font-weight: 400;
+    }
+
+    & .card:hover {
+      background-color: var(--shape-hover);
+    }
+
+    & input[type="radio"] {
+      display: none;
+    }
+
+    & input[type="radio"]:checked+label {
+      border: 2px solid var(--brand-light);
+    }
+  }
+
+  & .detail {
+    gap: 1rem;
+
+    & .black-white {
+
+      & .dark-mode {
+        margin-top: 1.25rem;
+        width: 176px;
+
+        & input[type="checkbox"] {
+          display: none;
+        }
+
+        & label {
+          position: relative;
+          display: block;
+          width: 64px;
+          height: 32px;
+          background-color: var(--shape-button);
+          border: 1px solid var(--input-stroke);
+          border-radius: 1rem;
+          padding: .25rem;
+        }
+
+        & label::before {
+          content: "";
+          display: block;
+          width: 24px;
+          height: 24px;
+          background-color: var(--input-stroke);
+          border-radius: 50%;
+
+          position: absolute;
+          top: .20rem;
+        }
+
+        & label::after {
+          content: "Escuro";
+          position: absolute;
+          right: -3.5rem;
+          font-family: var(--ff-open-sans);
+          font-weight: 400;
+          color: var(--text-heading);
+          font-size: .875rem;
+        }
+
+        & input[type="checkbox"]:checked+label {
+          background-color: var(--brand-light);
+        }
+
+        & input[type="checkbox"]:checked+label::before {
+          background-color: var(--text-heading);
+          right: .25rem;
+        }
+
+        & input[type="checkbox"]:checked+label::after {
+          content: "Claro";
+        }
+
+      }
+    }
+
+    & .photo-cover {
+
+      & input[type="file"] {
+        display: none;
+      }
+
+      & .cover-upload {
+        height: 40px;
+        display: flex;
+        align-items: center;
+        gap: .5rem;
+        margin-top: 1rem;
+        background-color: var(--shape-button);
+        border-radius: .5rem;
+        padding: .75rem;
+        font-weight: 500;
+        cursor: pointer;
+      }
+    }
+
+  }
+
+}
+
+.contact {
+  border-bottom: 1px solid var(--input-stroke);
+}
+
+.terms {
+
+  & .check {
+    gap: .75rem;
+    padding-bottom: .25rem;
+
+    & input[type="checkbox"] {
+      appearance: none;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      position: relative;
+      width: 20px;
+      height: 20px;
+      background-color: var(--input-base);
+      border: 1px solid var(--input-stroke);
+      border-radius: .25rem;
+    }
+
+    & input[type="checkbox"]:checked {
+      border: 1px solid var(--brand-light);
+      border-radius: initial;
+      cursor: pointer;
+    }
+
+    & input[type="checkbox"]:checked::after {
+      content: '✓';
+      color: var(--brand-light);
+      position: absolute;
+      font-size: 14px;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+
+    & a {
+      color: var(--brand-light);
+      text-decoration: underline;
+    }
+  }
+
+}

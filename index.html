@@ -14,7 +14,390 @@
 </head>
 
 <body>
+  <main class="container">
+    <section class="hero">
+      <div class="header">
+        <img src="assets/image/Logo.svg" alt="" class="img-logo">
+        <h1 class="logo">Festivite</h1>
+        <p class="text-body">Crie um convite digital para o seu evento</p>
+      </div>
+    </section>
 
+
+    <section class="invitation">
+
+      <h1 class="heading heading-md">Crie seu convite</h1>
+
+      <form action="" method="post">
+        <fieldset class="about ">
+          <div class="section">
+            <legend class="heading heading-sm flex align-center">
+              <img src="assets/icons/calendar.svg" alt="Ícone de um calendario">
+              Sobre o evento
+            </legend>
+
+            <div class="input-box">
+              <label for="title" class="text-body text-body-sm-regular">Título</label>
+              <input type="text" name="title" id="title" placeholder="Nome do evento" required
+                class="input-inline text-body text-body-md-regular">
+              <span class="error-message">
+                <img src="assets/icons/circle-alert.svg" alt="">
+                Campo Obrigatório</span>
+            </div>
+
+            <div class="input-flex grid">
+              <div class="input-box">
+                <label for="initial" class="text-body text-body-sm-regular">Início</label>
+                <input type="datetime" name="initial" id="initial" placeholder="DD/MM/AAAA, --:--" required
+                  class="input-inline text-body text-body-md-regular">
+                <span class="error-message">
+                  <img src="assets/icons/circle-alert.svg" alt="">
+                  Campo Obrigatório</span>
+              </div>
+
+              <div class="input-box">
+                <label for="end" class="text-body text-body-sm-regular">Fim</label>
+                <input type="datetime" name="end" id="end" placeholder="DD/MM/AAAA, --:--" required
+                  class="input-inline text-body text-body-md-regular">
+                <span class="error-message">
+                  <img src="assets/icons/circle-alert.svg" alt="">
+                  Campo Obrigatório</span>
+              </div>
+            </div>
+
+            <div class="input-flex grid">
+              <div class="input-box">
+                <label for="type" class="text-body text-body-sm-regular">Tipo</label>
+
+                <div class="input-inline check-flex grid input-flex align-center">
+
+                  <div class="check-inline">
+                    <input type="radio" name="type" id="in-person" value="1" checked>
+                    <label for="in-person" class=" flex align-center justify-center text-body text-body-md-regular">
+                      <svg width="16" height="16" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                          d="M10.6666 3.66675C10.2246 3.66675 9.80067 3.84234 9.48811 4.1549C9.17555 4.46746 8.99996 4.89139 8.99996 5.33341V28.3334H23V5.33341C23 4.89139 22.8244 4.46746 22.5118 4.1549C22.1992 3.84234 21.7753 3.66675 21.3333 3.66675H10.6666ZM25 11.0001V5.33341C25 4.36095 24.6136 3.42832 23.926 2.74069C23.2384 2.05306 22.3058 1.66675 21.3333 1.66675H10.6666C9.69417 1.66675 8.76153 2.05306 8.0739 2.74069C7.38627 3.42832 6.99996 4.36095 6.99996 5.33341V15.0001H5.33329C4.36083 15.0001 3.4282 15.3864 2.74057 16.074C2.05293 16.7617 1.66663 17.6943 1.66663 18.6667V26.6667C1.66663 27.6392 2.05293 28.5718 2.74057 29.2595C3.4282 29.9471 4.36083 30.3334 5.33329 30.3334H26.6666C27.6391 30.3334 28.5717 29.9471 29.2593 29.2595C29.947 28.5718 30.3333 27.6392 30.3333 26.6667V14.6667C30.3333 13.6943 29.947 12.7617 29.2593 12.074C28.5717 11.3864 27.6391 11.0001 26.6666 11.0001H25ZM25 13.0001V28.3334H26.6666C27.1087 28.3334 27.5326 28.1578 27.8451 27.8453C28.1577 27.5327 28.3333 27.1088 28.3333 26.6667V14.6667C28.3333 14.2247 28.1577 13.8008 27.8451 13.4882C27.5326 13.1757 27.1087 13.0001 26.6666 13.0001H25ZM6.99996 17.0001H5.33329C4.89127 17.0001 4.46734 17.1757 4.15478 17.4882C3.84222 17.8008 3.66663 18.2247 3.66663 18.6667V26.6667C3.66663 27.1088 3.84222 27.5327 4.15478 27.8453C4.46734 28.1578 4.89127 28.3334 5.33329 28.3334H6.99996V17.0001ZM12.3333 8.00008C12.3333 7.4478 12.781 7.00008 13.3333 7.00008H18.6666C19.2189 7.00008 19.6666 7.4478 19.6666 8.00008C19.6666 8.55237 19.2189 9.00008 18.6666 9.00008H13.3333C12.781 9.00008 12.3333 8.55237 12.3333 8.00008ZM12.3333 13.3334C12.3333 12.7811 12.781 12.3334 13.3333 12.3334H18.6666C19.2189 12.3334 19.6666 12.7811 19.6666 13.3334C19.6666 13.8857 19.2189 14.3334 18.6666 14.3334H13.3333C12.781 14.3334 12.3333 13.8857 12.3333 13.3334ZM12.3333 18.6667C12.3333 18.1145 12.781 17.6667 13.3333 17.6667H18.6666C19.2189 17.6667 19.6666 18.1145 19.6666 18.6667C19.6666 19.219 19.2189 19.6667 18.6666 19.6667H13.3333C12.781 19.6667 12.3333 19.219 12.3333 18.6667ZM12.3333 24.0001C12.3333 23.4478 12.781 23.0001 13.3333 23.0001H18.6666C19.2189 23.0001 19.6666 23.4478 19.6666 24.0001C19.6666 24.5524 19.2189 25.0001 18.6666 25.0001H13.3333C12.781 25.0001 12.3333 24.5524 12.3333 24.0001Z"
+                          fill="currentColor" />
+                      </svg>
+                      Presencial</label>
+                  </div>
+
+                  <div class="check-inline">
+                    <input type="radio" name="type" id="online" value="2">
+                    <label for="online" class="flex align-center justify-center text-body text-body-md-regular">
+                      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                          d="M2.66671 4.5C2.20647 4.5 1.83337 4.8731 1.83337 5.33333V10.6667C1.83337 11.1269 2.20647 11.5 2.66671 11.5H9.33337C9.79361 11.5 10.1667 11.1269 10.1667 10.6667V8.6735C10.1666 8.66864 10.1666 8.66378 10.1667 8.65892V7.00949C10.1666 7.00347 10.1666 6.99746 10.1667 6.99145V5.33333C10.1667 4.8731 9.79361 4.5 9.33337 4.5H2.66671ZM11.1667 6.12939V5.33333C11.1667 4.32081 10.3459 3.5 9.33337 3.5H2.66671C1.65419 3.5 0.833374 4.32081 0.833374 5.33333V10.6667C0.833374 11.6792 1.65419 12.5 2.66671 12.5H9.33337C10.3459 12.5 11.1667 11.6792 11.1667 10.6667V9.60093L13.8717 11.4043C13.9972 11.4878 14.143 11.5357 14.2936 11.5429C14.4441 11.5501 14.5938 11.5163 14.7267 11.4452C14.8596 11.374 14.9707 11.2682 15.0482 11.1389C15.1257 11.0096 15.1666 10.8617 15.1667 10.7109V5.24681C15.1667 5.24677 15.1667 5.24686 15.1667 5.24681C15.1667 5.10024 15.1281 4.9561 15.0547 4.82923C14.9812 4.70231 14.8756 4.59702 14.7485 4.52398C14.6213 4.45094 14.4772 4.41274 14.3305 4.41324C14.1839 4.41374 14.04 4.45291 13.9134 4.52681L11.1667 6.12939ZM11.1667 7.28715V8.39908L14.1667 10.3991V5.53677L11.1667 7.28715Z"
+                          fill="currentColor" />
+                      </svg>
+                      Online</label>
+                  </div>
+
+                </div>
+              </div>
+
+              <div class="input-box">
+                <label for="location" class="text-body text-body-sm-regular">Local</label>
+                <input type="text" name="location" id="location" placeholder="Link ou endereço" required
+                  class="input-inline text-body text-body-md-regular">
+                <span class="error-message">
+                  <img src="assets/icons/circle-alert.svg" alt="">
+                  Campo Obrigatório</span>
+              </div>
+            </div>
+
+            <div class="input-box">
+              <label for="description" class="text-body text-body-sm-regular">Descrição</label>
+              <textarea class="input-inline" name="description" id="description"
+                placeholder="Escreva sobre os detalhes do evento" required rows="5"></textarea>
+              <span class="error-message">
+                <img src="assets/icons/circle-alert.svg" alt="">
+                Campo Obrigatório</span>
+            </div>
+          </div>
+        </fieldset>
+
+        </fieldset>
+
+        <fieldset class="customization">
+          <div class="section">
+            <legend class="heading heading-sm flex align-center">
+              <img src="assets/icons/paintbrush-vertical.svg" alt="Ícone de um pincel">
+              Personalização
+            </legend>
+
+            <h3 class="text-body text-body-sm-regular">Cor principal</h3>
+
+            <div class="colors flex align-center">
+
+              <div class="color">
+                <input type="radio" name="color" id="brand-light" value="1" checked>
+                <label for="brand-light" class="brand-light"></label>
+              </div>
+
+              <div class="color">
+                <input type="radio" name="color" id="navy" value="2">
+                <label for="navy" class="navy"></label>
+              </div>
+
+              <div class="color">
+                <input type="radio" name="color" id="purple" value="3">
+                <label for="purple" class="purple"></label>
+              </div>
+
+              <div class="color">
+                <input type="radio" name="color" id="yellow" value="4">
+                <label for="yellow" class="fuschia"></label>
+              </div>
+
+              <div class="color">
+                <input type="radio" name="color" id="pink" value="5">
+                <label for="pink" class="pink"></label>
+              </div>
+
+              <div class="color">
+                <input type="radio" name="color" id="danger" value="6">
+                <label for="danger" class="danger"></label>
+              </div>
+
+              <div class="color">
+                <input type="radio" name="color" id="orange" value="7">
+                <label for="orange" class="orange"></label>
+              </div>
+
+              <div class="color">
+                <input type="radio" name="color" id="yellow" value="8">
+                <label for="yellow" class="yellow"></label>
+              </div>
+
+              <div class="color">
+                <input type="radio" name="color" id="lime" value="9">
+                <label for="lime" class="lime"></label>
+              </div>
+
+              <div class="color">
+                <input type="radio" name="color" id="green" value="10">
+                <label for="green" class="green"></label>
+              </div>
+
+              <div class="color">
+                <input type="radio" name="color" id="cyan" value="11">
+                <label for="cyan" class="cyan"></label>
+              </div>
+
+            </div>
+
+            <h3 class="text-body text-body-sm-regular">Tema do evento</h3>
+
+            <div class="cards flex align-center">
+
+
+              <div>
+                <input type="radio" name="theme" id="aniversario">
+                <label for="aniversario" class="card">
+                  <img src="assets/image/aniversario.svg" alt="">
+                  <span class="heading heading-sm">Aniversário</span>
+                </label>
+              </div>
+
+              <div>
+                <input type="radio" name="theme" id="infantil">
+                <label for="infantil" class="card">
+                  <img src="assets/image/infantil.svg" alt="">
+                  <span class="heading heading-sm">Infantil</span>
+                </label>
+              </div>
+
+              <div>
+                <input type="radio" name="theme" id="formatura">
+                <label for="formatura" class="card">
+                  <img src="assets/image/formatura.svg" alt="">
+                  <span class="heading heading-sm">Formatura</span>
+                </label>
+              </div>
+
+              <div>
+                <input type="radio" name="theme" id="casamento">
+                <label for="casamento" class="card">
+                  <img src="assets/image/casamento.svg" alt="">
+                  <span class="heading heading-sm">Casamento</span>
+                </label>
+              </div>
+
+              <div>
+                <input type="radio" name="theme" id="cha-de-bebe">
+                <label for="cha-de-bebe" class="card">
+                  <img src="assets/image/cha-de-bebe.svg" alt="">
+                  <span class="heading heading-sm">Chá de bebê</span>
+                </label>
+              </div>
+
+              <div>
+                <input type="radio" name="theme" id="cha-de-panela">
+                <label for="cha-de-panela" class="card">
+                  <img src="assets/image/cha-de-panela.svg" alt="">
+                  <span class="heading heading-sm">Chá de panela</span>
+                </label>
+              </div>
+
+              <div>
+                <input type="radio" name="theme" id="carnaval">
+                <label for="carnaval" class="card">
+                  <img src="assets/image/carnaval.svg" alt="">
+                  <span class="heading heading-sm">Carnaval</span>
+                </label>
+              </div>
+
+              <div>
+                <input type="radio" name="theme" id="pascoa">
+                <label for="pascoa" class="card">
+                  <img src="assets/image/pascoa.svg" alt="">
+                  <span class="heading heading-sm">Páscoa</span>
+                </label>
+              </div>
+
+              <div>
+                <input type="radio" name="theme" id="sao-joao">
+                <label for="sao-joao" class="card">
+                  <img src="assets/image/sao-joao.svg" alt="">
+                  <span class="heading heading-sm">São João</span>
+                </label>
+              </div>
+
+              <div>
+                <input type="radio" name="theme" id="halloween">
+                <label for="halloween" class="card">
+                  <img src="assets/image/halloween.svg" alt="">
+                  <span class="heading heading-sm">Halloween</span>
+                </label>
+              </div>
+
+              <div>
+                <input type="radio" name="theme" id="natal">
+                <label for="natal" class="card">
+                  <img src="assets/image/natal.svg" alt="">
+                  <span class="heading heading-sm">Natal</span>
+                </label>
+              </div>
+
+              <div>
+                <input type="radio" name="theme" id="outro">
+                <label for="outro" class="card">
+                  <img src="assets/image/outro.svg" alt="">
+                  <span class="heading heading-sm">Outro</span>
+                </label>
+              </div>
+
+            </div>
+
+            <div class="detail flex align-center">
+              <div class="black-white">
+                <h3 class="text-body text-body-sm-regular">Estilo</h3>
+
+                <div class="dark-mode">
+                  <input type="checkbox" name="mode" id="mode" checked>
+                  <label for="mode"></label>
+                </div>
+              </div>
+
+              <div class="photo-cover">
+                <h3 class="text-body text-body-sm-regular">Foto de capa</h3>
+
+                <label for="cover" class="cover-upload heading heading-sm">
+                  <img src="assets/icons/upload.svg" alt="">
+                  Selecionar
+                </label>
+
+                <input type="file" name="cover" id="cover" required>
+
+              </div>
+
+            </div>
+
+          </div>
+        </fieldset>
+
+        <fieldset class="contact">
+          <div class="section">
+
+            <legend class="heading heading-sm flex align-center">
+              <img src="assets/icons/contact.svg" alt="Ícone de um pincel">
+              Dados para contato
+            </legend>
+
+
+            <div class="input-box">
+              <label for="your-name" class="text-body text-body-sm-regular">Título</label>
+              <input type="text" name="your-name" id="your-name" placeholder="Nome completo" required
+                class="input-inline text-body text-body-md-regular">
+              <span class="error-message">
+                <img src="assets/icons/circle-alert.svg" alt="">
+                Campo obrigatório</span>
+            </div>
+
+            <div class="input-flex grid">
+              <div class="input-box">
+                <label for="email" class="text-body text-body-sm-regular">E-mail</label>
+                <input type="email" name="email" id="email" placeholder="exemplo@email.com" required
+                  class="input-inline text-body text-body-md-regular">
+                <span class="error-message">
+                  <img src="assets/icons/circle-alert.svg" alt="">
+                  Campo Obrigatório</span>
+              </div>
+
+              <div class="input-box">
+                <label for="cel" class="text-body text-body-sm-regular">Fim</label>
+                <input type="tel" name="cel" id="cel" placeholder="(99) 9999-9999" required
+                  class="input-inline text-body text-body-md-regular">
+                <span class="error-message">
+                  <img src="assets/icons/circle-alert.svg" alt="">
+                  Campo Obrigatório</span>
+              </div>
+
+            </div>
+
+          </div>
+
+        </fieldset>
+
+        <fieldset class="terms">
+
+          <div class="section">
+
+            <div class="check flex align-center">
+              <input type="checkbox" name="policy" id="policy">
+              <label for="policy" class="text-body text-body-sm-regular">
+                Li e concordo com os <a href="#">Termos e Condições</a> e com a <a href="">Política de Privacidade</a>
+              </label>
+            </div>
+
+            <div class="check flex align-center">
+              <input type="checkbox" name="update-email" id="update-email">
+              <label for="update-email" class="text-body text-body-sm-regular">
+                Aceito receber atualizações e promoções por e-mail
+              </label>
+            </div>
+
+            <div class="check flex align-center">
+              <input type="checkbox" name="update-sms" id="update-sms">
+              <label for="update-sms" class="text-body text-body-sm-regular">
+                Aceito receber atualizações e promoções por SMS
+              </label>
+            </div>
+
+          </div>
+
+        </fieldset>
+
+        <button type="submit" class="btn">
+          <img src="assets/icons/ticket.svg" alt="">
+          Gerar convite</button>
+
+      </form>
+
+    </section>
+
+  </main>
 </body>
 
 </html>

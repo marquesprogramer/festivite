@@ -1,4 +1,4 @@
-:root{
+:root {
   --fuschia: #ff59f9;
   --purple: #b259ff;
   --pink: #ff598b;
@@ -32,29 +32,42 @@
   --ff-open-sans: "Open Sans", sans-serif;
 }
 
-*{
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-html{
-  max-width: 1366px;
-  background-color: var(--gray-500);
+html {
+  background-color: var(--shape-body);
+  padding-block: 80px;
+
+  scroll-behavior: smooth;
 }
 
-.body{
+.body {
+  margin: 0 auto;
   font-size: 1rem;
+  place-items: center;
 }
 
-.container{
-  padding-inline: 163px;
+main {
+  display: flex;
+  justify-content: space-between;
 }
 
-a{
+.container {
+  padding-inline: 130px;
+}
+
+.section {
+  padding-block: 3rem;
+}
+
+a {
   text-decoration: none;
 }
 
-ul{
+ul {
   list-style: none;
 }
